@@ -22,22 +22,22 @@ Tile Finder is a clone of Mahjong game,  one of the most popular Chinese game pl
 
 ## Implementation Timeline
 
-1. ### Day 1 
+### Day 1 
 * Get done with the general logic of the game
 * Make the grid
 * Get familiar with canvas(possibly animation)
 
-2. ### Day 2 
+### Day 2 
 * Start working on the tiles
 * Populate the board
 * Styling 
 
-3. ### Day 3 
+### Day 3 
 * Working on the frontend, styling splash
 * Get music to play on the background
 * Get timer to work
 
-4. ### Day 4 
+### Day 4 
 * Create leaderboard
 * Complete general logic of the game
 * Add instructions, if have time left 

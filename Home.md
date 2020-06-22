@@ -10,11 +10,38 @@ Tile Finder is a clone of Mahjong game,  one of the most popular Chinese game pl
 2. After press start, grid will get populated with timer on top
 3. By pressing 2 same tiles, both of them will disappear
 4. If no possible moves left, tiles will get shuffled again
+5. Music will be playing on the back
 
 
 ## Technology
-* JavaScript 
+* Vanilla JS 
 * Heroku
 * three.js (possible animation)
 * HTML5 Canvas
 * Webpack 
+
+## Implementation Timeline
+
+1. ### Day 1 
+* Get done with the general logic of the game
+* Make the grid
+* Get familiar with canvas(possibly animation)
+
+2. ### Day 2 
+* Start working on the tiles
+* Populate the board
+* Styling 
+
+3. ### Day 3 
+* Working on the frontend, styling splash
+* Get music to play on the background
+* Get timer to work
+
+4. ### Day 4 
+* Create leaderboard
+* Complete general logic of the game
+* Add instructions, if have time left 
+
+## Bonus Feature
+* Hint feature, player can ask for a hint
+* Add mode for 2 players

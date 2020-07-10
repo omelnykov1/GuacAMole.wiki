@@ -1,9 +1,10 @@
 # Guac-A-Mole
 
+### [Live](https://omelnykov1.github.io/GuacAMole/)
 
 ## Background
 
-Guac-A-Mole is a clone of popular arcade game Whack-A-Mole, which involves quickly and repeatedly hitting avocados with a mallet as they pop up from holes to make a nice and fresh guacamole.
+Guac-A-Mole is a clone of popular arcade game Whack-A-Mole, which involves quickly and repeatedly hitting avocados with a mallet as they pop up from holes to make nice and fresh guacamole.
 
 ## Functionality and MVP
 

@@ -8,16 +8,15 @@ Guac-A-Mole is a clone of popular arcade game Whack-A-Mole, which involves quick
 ## Functionality and MVP
 
 1. Start game/ end game
-2. After press start, grid will appear with avocados starting popping up.
-3. Player can miss avocado 3 times, after that game ends and a plate of made guacamole shows on the screen.
-4. There will be 3 levels of difficulty: Easy, Medium and Hard.
+2. After press start, the grid will appear with avocados starting popping up.
+3. Players can miss avocado 5 times after that game ends and a plate of made guacamole shows on the screen.
+4. There will be 3 levels of difficulty: Easy, Medium, and Hard.
 5. Music will be playing on the back
 
 
 ## Technology
 * Vanilla JS 
 * Heroku
-* three.js (possible animation)
 * HTML5 Canvas
 * Webpack 
 
@@ -35,7 +34,7 @@ Guac-A-Mole is a clone of popular arcade game Whack-A-Mole, which involves quick
 ### Day 3 
 * Working on the frontend, styling splash
 * Get music to play on the background
-* Woking on creating different levels of difficulty 
+* Working on creating different levels of difficulty 
 
 ### Day 4 
 * Create leaderboard
